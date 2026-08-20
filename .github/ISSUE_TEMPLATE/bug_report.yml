@@ -1,0 +1,49 @@
+name: Bug report
+description: Report a stale fact, broken link, or incorrect public claim
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep this knowledge base accurate. For security concerns, email **hello@thisux.com** instead (see [SECURITY.md](../../SECURITY.md)).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Fact sheet / README / llms.txt
+        - Platforms or media formats
+        - MCP docs or tool list
+        - CLI docs
+        - REST API docs
+        - Security, privacy, or limitations
+        - Broken link or navigation
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Affected file
+      description: Path in this repository, if known.
+      placeholder: docs/platforms.md
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What is incorrect?
+      description: Quote the claim and say what is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected fact
+      description: What the page should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Public source
+      description: Link or quote that supports the correction.
+      placeholder: https://www.dunsocial.com/docs/...

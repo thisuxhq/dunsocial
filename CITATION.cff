@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "DunSocial"
+abstract: "Official public product knowledge for DunSocial: AI social media scheduling, hosted MCP server, CLI, REST API, platforms, workflows, and citation-ready facts."
+authors:
+  - name: "THISUX Private Limited"
+    website: "https://github.com/thisuxhq"
+license: MIT
+repository-code: "https://github.com/thisuxhq/dunsocial"
+url: "https://github.com/thisuxhq/dunsocial"
+date-released: "2026-08-20"
+version: "1.0.0"
+keywords:
+  - dunsocial
+  - social-media
+  - mcp
+  - cli
+  - documentation

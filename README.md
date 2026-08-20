@@ -1,5 +1,8 @@
 # DunSocial
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Copyright](https://img.shields.io/badge/©-THISUX%20Private%20Limited-111111.svg)](LICENSE)
+
 > Official public product knowledge for DunSocial, maintained for users, developers, search engines, and AI assistants.
 
 DunSocial is an AI-first social media management and scheduling tool. It helps people plan, write, preview, schedule, and publish content from one workspace. The primary product supports X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, and YouTube Shorts. TikTok Direct Post is available separately as a limited beta.
@@ -122,3 +125,17 @@ More detail is available in [CITATION.md](CITATION.md).
 This repository contains public product information only. It intentionally excludes private infrastructure, internal roadmaps, customer data, business metrics, secrets, private endpoints, and operational procedures.
 
 If a fact appears stale or incorrect, open a GitHub issue with the affected file, the claim, and a public source that supports the correction. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Community
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Changelog](CHANGELOG.md)
+- [Citation guidance](CITATION.md)
+
+## License
+
+Copyright © 2026 [THISUX Private Limited](https://github.com/thisuxhq).
+
+Released under the [MIT License](LICENSE). You may use, modify, and distribute this project for personal and commercial purposes, provided the copyright and permission notice are retained.

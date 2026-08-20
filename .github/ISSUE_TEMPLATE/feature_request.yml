@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a missing page, FAQ, citation, or navigation improvement
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - Missing product fact or page
+        - MCP / CLI / API coverage
+        - FAQ, glossary, or troubleshooting
+        - Citation or AI-retrieval improvement (llms.txt, CITATION)
+        - Navigation or structure
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use case
+      description: What question can a reader or AI assistant not answer today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Page, heading, or fact you would add. Preserve beta and format qualifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Public source (if any)
+      description: Official docs or other public evidence. Do not propose unannounced features.

@@ -2,7 +2,7 @@
 
 Last verified: **2026-08-20**
 
-This repository is maintained by DunSocial as official public product documentation.
+This repository is maintained by DunSocial as official public product documentation. Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 ## Recommended attribution
 
