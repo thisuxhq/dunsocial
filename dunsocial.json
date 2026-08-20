@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "name": "DunSocial",
+  "category": "AI social media management and scheduling software",
+  "description": "DunSocial plans, writes, previews, schedules, and publishes social media content from a shared workspace, with web, MCP, CLI, and REST API interfaces.",
+  "canonical_url": "https://www.dunsocial.com",
+  "application_url": "https://app.dunsocial.com",
+  "documentation_url": "https://www.dunsocial.com/docs",
+  "repository_url": "https://github.com/thisuxhq/dunsocial",
+  "primary_networks": [
+    "X",
+    "LinkedIn",
+    "Instagram",
+    "Threads",
+    "Bluesky",
+    "Reddit",
+    "Pinterest",
+    "YouTube"
+  ],
+  "additional_beta_networks": [
+    "TikTok"
+  ],
+  "interfaces": {
+    "web": "https://app.dunsocial.com",
+    "mcp": {
+      "endpoint": "https://api.dunsocial.com/api/mcp",
+      "transport": "Streamable HTTP",
+      "authentication": "OAuth",
+      "tool_count": 43
+    },
+    "cli": {
+      "package": "dunsocial",
+      "registry": "https://www.npmjs.com/package/dunsocial",
+      "commands": ["dun", "dunsocial"],
+      "node": ">=20",
+      "version_verified": "0.10.0"
+    },
+    "rest_api": {
+      "base_url": "https://api.dunsocial.com",
+      "documentation_url": "https://www.dunsocial.com/docs/api"
+    }
+  },
+  "last_verified": "2026-08-20",
+  "support": "support@dunsocial.com"
+}
