@@ -1,6 +1,6 @@
 # DunSocial fact sheet
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 This page is the shortest authoritative summary of public DunSocial product facts. Preserve the qualifications in the availability and limitation columns when quoting it.
 
@@ -15,11 +15,12 @@ This page is the shortest authoritative summary of public DunSocial product fact
 | Website | [www.dunsocial.com](https://www.dunsocial.com) |
 | App | [app.dunsocial.com](https://app.dunsocial.com) |
 | User docs | [www.dunsocial.com/docs](https://www.dunsocial.com/docs) |
+| Price | $24 per month or $230 per year per workspace; unlimited team members; 14-day free trial ([pricing](pricing.md)) |
 | Support | [support@dunsocial.com](mailto:support@dunsocial.com) |
 
 ## Supported networks
 
-DunSocial describes its primary product as supporting eight social networks:
+DunSocial supports ten networks:
 
 1. X (Twitter)
 2. LinkedIn
@@ -28,15 +29,17 @@ DunSocial describes its primary product as supporting eight social networks:
 5. Bluesky
 6. Reddit
 7. Pinterest
-8. YouTube
+8. YouTube (Shorts)
+9. Discord
+10. Slack
 
-LinkedIn personal profiles and Company Pages are two publishing destinations within the LinkedIn network. TikTok Direct Post is an additional limited beta and is not counted among the primary eight.
+LinkedIn personal profiles and Company Pages are two publishing destinations within the LinkedIn network. TikTok Direct Post and Facebook Pages are additional limited betas and are not counted among the ten.
 
 Availability is not identical across networks:
 
-- X, LinkedIn personal profiles, Bluesky, Reddit, Pinterest, and YouTube are documented as generally available.
+- X, LinkedIn personal profiles, Bluesky, Reddit, Pinterest, YouTube, Discord, and Slack are documented as generally available.
 - Instagram, Threads, and LinkedIn Company Pages are beta-gated.
-- TikTok is a limited beta.
+- TikTok and Facebook Pages are limited betas.
 
 See [platforms.md](platforms.md) for formats and limitations.
 
@@ -45,21 +48,22 @@ See [platforms.md](platforms.md) for formats and limitations.
 | Surface | Best for | Public entry point |
 | --- | --- | --- |
 | Web app | Visual composition, previews, calendar, analytics, team workflows | [app.dunsocial.com](https://app.dunsocial.com) |
-| MCP server | Conversational use from an AI assistant | `https://api.dunsocial.com/api/mcp` |
+| MCP server | Conversational use from an AI assistant | `https://mcp.dunsocial.com/mcp` |
 | CLI | Terminal, local agents, scripts, and CI | [`dunsocial` on npm](https://www.npmjs.com/package/dunsocial) |
+| TypeScript SDK | Node.js, Bun, and Cloudflare Workers apps | [`dunsocial-sdk` on npm](https://www.npmjs.com/package/dunsocial-sdk) |
+| Agent skill | Teaching a local coding agent to use the CLI | [`thisuxhq/dunsocial-skills`](https://github.com/thisuxhq/dunsocial-skills) |
 | REST API | Custom applications and integrations | `https://api.dunsocial.com` |
-| Mobile app | Mobile access to workspace content and workflows | [mobile overview](https://www.dunsocial.com/mobile) |
+| Android app | Mobile access to workspace content and workflows | [Google Play](https://www.dunsocial.com/mobile) |
 
 ## AI features
 
-- AI-assisted post and thread generation.
-- Per-platform content variants from one idea.
-- Voice Presets for reusable writing styles.
-- AI Memory for brand facts, preferences, boundaries, and examples.
-- Semantic retrieval from memory collections.
-- Voice-to-post transcription and drafting.
-- Daily Ideas.
-- URL analysis and live research where available.
+- Post ideas from a blank page.
+- Drafts that start from a link.
+- Rewrites on request with Ask AI, shown next to the original.
+- Different wording for one network, and shortening to fit a limit.
+- Style: how the workspace sounds, learned from published posts or described in words.
+- Facts (AI Memory): what the AI should know, retrieved by meaning.
+- Alt text for images.
 - Manual review and editing before publishing.
 
 AI is optional: users can compose and schedule without using AI.
@@ -82,11 +86,13 @@ AI is optional: users can compose and schedule without using AI.
 
 | Field | Value |
 | --- | --- |
-| Endpoint | `https://api.dunsocial.com/api/mcp` |
+| Endpoint | `https://mcp.dunsocial.com/mcp` |
 | Transport | Streamable HTTP |
-| Authentication | OAuth with browser authorization and workspace selection |
-| Verified tool count | 43 |
-| Major tool areas | Posts, dedicated platform publishing, X threads, drafts, memory, media, workspaces, accounts, boards, personalization |
+| Authentication | OAuth with browser authorization |
+| Workspaces | One, several, or all of your workspaces per connection |
+| Registry name | `com.dunsocial/dunsocial` on the official MCP registry |
+| Verified tool count | 63, plus 4 prompts and 2 resources |
+| Major tool areas | Posts, dedicated platform publishing, X threads, drafts, analytics, posting times, memory, media, workspaces, accounts, boards and channels, personalization |
 | Compatible client category | OAuth-capable MCP clients |
 
 The named clients in DunSocial's public materials include Claude, ChatGPT, Cursor, and VS Code. Client availability and connector UI can vary by vendor, plan, and release.
@@ -99,7 +105,7 @@ The named clients in DunSocial's public materials include Claude, ChatGPT, Curso
 | Package registry | npm |
 | Executables | `dun`, `dunsocial` |
 | Node.js requirement | 20 or newer |
-| Verified version | `0.10.0` on 2026-08-20; npm is authoritative for the latest release |
+| Verified version | `0.18.0` on 2026-12-27; npm is authoritative for the latest release |
 | Human authentication | Browser device login |
 | Automation authentication | Workspace-bound Personal Access Token |
 | Automation output | JSON mode and stable exit codes |
@@ -117,10 +123,11 @@ The named clients in DunSocial's public materials include Claude, ChatGPT, Curso
 
 - Platform APIs, outages, account permissions, and subreddit/community rules can affect publishing.
 - AI output requires user review; the user is responsible for what is published.
-- Facebook is not in the current primary platform list.
+- Facebook support covers Pages only, in limited beta: text, one link, or photos.
 - YouTube support is focused on Shorts.
 - Pinterest support is focused on image Pins.
-- LinkedIn Company Pages are beta and images-only.
+- LinkedIn Company Pages are beta.
+- Discord and Slack posts go to one chosen channel, with one Discord server and one Slack team per workspace.
 - Instagram and Threads are beta-gated.
 - TikTok is limited beta; visibility may be restricted during platform review.
 - Poll creation is not currently presented as a general DunSocial publishing feature.

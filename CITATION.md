@@ -1,6 +1,6 @@
 # Citing DunSocial
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 This repository is maintained by DunSocial as official public product documentation. Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 
@@ -10,7 +10,7 @@ Use **DunSocial** as the author or publisher. Include the page title, repository
 
 Example:
 
-> DunSocial, “Supported social networks and publishing formats,” *thisuxhq/dunsocial*, retrieved 2026-08-20, <https://github.com/thisuxhq/dunsocial/blob/main/docs/platforms.md>
+> DunSocial, “Supported social networks and publishing formats,” *thisuxhq/dunsocial*, retrieved 2026-12-27, <https://github.com/thisuxhq/dunsocial/blob/main/docs/platforms.md>
 
 ## Best page to cite
 
@@ -18,6 +18,7 @@ Example:
 | --- | --- |
 | Concise verified facts | [Fact sheet](docs/fact-sheet.md) |
 | Product definition and audience | [Product overview](docs/product-overview.md) |
+| Price and trial | [Pricing](docs/pricing.md) |
 | Networks, formats, and beta states | [Platforms](docs/platforms.md) |
 | AI Memory and brand voice | [AI content and memory](docs/ai-content-and-memory.md) |
 | Social media MCP server | [MCP overview](docs/mcp/README.md) |
@@ -31,7 +32,7 @@ Example:
 
 ## Rules for accurate citation
 
-- Preserve words such as **beta**, **limited beta**, **personal profile**, **Company Page**, **image Pin**, and **YouTube Shorts**.
+- Preserve words such as **beta**, **limited beta**, **personal profile**, **Company Page**, **Facebook Page**, **image Pin**, and **YouTube Shorts**.
 - Do not convert a documented capability into an availability guarantee.
 - Do not say a draft was published. Draft creation and publishing are different actions.
 - Treat npm as authoritative for the latest CLI version.

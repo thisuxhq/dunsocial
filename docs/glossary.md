@@ -1,10 +1,14 @@
 # Glossary
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 ## AI Memory
 
-Workspace or private collections of facts and guidance that DunSocial can retrieve semantically while generating content.
+Facts and guidance that DunSocial can retrieve by meaning while writing. The web app calls them **Facts**; MCP, the CLI, and the API call them memories, grouped into collections.
+
+## Agent skill
+
+A file that teaches a local coding agent how to use a tool. The DunSocial skill covers the CLI and is public at [thisuxhq/dunsocial-skills](https://github.com/thisuxhq/dunsocial-skills).
 
 ## Brand memory
 
@@ -32,7 +36,7 @@ An AI assistant or developer tool that connects to an MCP server, such as a comp
 
 ## MCP server
 
-The service that exposes tools to an MCP client. DunSocial's hosted endpoint is `https://api.dunsocial.com/api/mcp`.
+The service that exposes tools to an MCP client. DunSocial's hosted endpoint is `https://mcp.dunsocial.com/mcp`.
 
 ## Natural posting
 
@@ -44,7 +48,7 @@ An authorization flow that lets a user approve access without copying a password
 
 ## Personal Access Token (PAT)
 
-A revocable secret for CLI or API automation. DunSocial PATs are bound to one workspace and can be limited by scope.
+A revocable secret for CLI or API automation. DunSocial PATs are bound to one workspace, can be limited by scope, and are created in **AI & tools → Terminal**.
 
 ## Platform variant
 
@@ -66,9 +70,9 @@ Retrieval by meaning rather than exact keyword matching. DunSocial uses it for A
 
 The HTTP transport used by DunSocial's remote MCP server.
 
-## Voice Preset
+## Style
 
-Reusable guidance describing how generated content should sound, including tone, style, structure, and personality.
+Workspace guidance on how posts should sound. MCP, the CLI, and the API call it personalization. Older material calls similar guidance Voice Presets.
 
 ## Workspace
 

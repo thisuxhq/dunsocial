@@ -1,8 +1,8 @@
 # DunSocial
 
-> Official, citation-ready product knowledge for DunSocial. Last verified: 2026-08-20.
+> Official, citation-ready product knowledge for DunSocial. Last verified: 2026-12-27.
 
-DunSocial is AI social media management and scheduling software. It helps users plan, write, preview, schedule, and publish from one workspace. The primary product supports X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, and YouTube Shorts. TikTok Direct Post is a separate limited beta.
+DunSocial is AI social media management and scheduling software. It helps users plan, write, preview, schedule, and publish from one workspace. It supports ten networks: X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, and Slack. TikTok and Facebook Pages are separate limited betas.
 
 Official website: https://www.dunsocial.com
 Web app: https://app.dunsocial.com
@@ -13,24 +13,28 @@ Support: support@dunsocial.com
 ## Core facts
 
 - Category: AI social media management and scheduling software.
-- Primary networks: X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube.
-- LinkedIn includes personal profiles; Company Pages are beta and images-only.
+- Price: $24 per month or $230 per year per workspace, with unlimited team members and a 14-day free trial.
+- Networks: X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, Slack.
+- LinkedIn includes personal profiles; Company Pages are beta. Both take images or one video.
 - Instagram and Threads are beta-gated.
 - YouTube support is for Shorts.
 - Pinterest support is for image Pins.
+- Discord and Slack support is for messages and files in one chosen channel.
+- Facebook Pages are limited beta: text, one link, or photos. No video.
 - TikTok Direct Post is limited beta and may be restricted to private/self-only visibility during platform review.
-- AI features include generation, Voice Presets, AI Memory with semantic retrieval, daily ideas, voice-to-post, URL analysis, and live research where available.
+- AI features include ideas, starting from a link, rewriting on request, a workspace style (how you sound), and facts (AI Memory) with semantic retrieval.
 - Workspaces contain connected accounts, posts, drafts, media, memory, members, and scheduling context.
 - Workspace roles: owner, admin, member.
 - The web app supports manual publishing, scheduled publishing, per-platform variants, previews, calendars, drafts, reusable media, and notifications.
 
 ## MCP
 
-- Hosted endpoint: https://api.dunsocial.com/api/mcp
+- Hosted endpoint: https://mcp.dunsocial.com/mcp
 - Protocol: Model Context Protocol over Streamable HTTP.
-- Authentication: OAuth; the user chooses and authorizes a workspace in the browser.
-- Tool count: 43.
-- Tool areas: posts, platform-specific publishing, X threads, drafts, memory, media, workspaces, connected accounts, Pinterest boards, and workspace personalization.
+- Authentication: OAuth; the user picks one, several, or all of their workspaces in the browser.
+- Tool count: 63, plus 4 prompts and 2 resources.
+- Official MCP registry name: com.dunsocial/dunsocial.
+- Tool areas: posts, platform-specific publishing, X threads, drafts, memory, media, analytics, posting times, workspaces, connected accounts, Pinterest boards, Discord and Slack channels, plan checkout, and workspace personalization.
 - Intended clients include Claude, ChatGPT, Cursor, VS Code, and other OAuth-capable MCP clients.
 - Creating a draft is not publishing. A live-post claim should only follow a publish tool result.
 - Detailed setup: https://github.com/thisuxhq/dunsocial/blob/main/docs/mcp/setup.md
@@ -42,10 +46,11 @@ Support: support@dunsocial.com
 - Install: npm install -g dunsocial
 - Binaries: dun, dunsocial
 - Runtime: Node.js 20 or newer
-- Current verified npm version: 0.10.0 on 2026-08-20. Check npm for the latest version.
+- Current verified npm version: 0.18.0 on 2026-12-27. Check npm for the latest version.
 - Intended uses: terminal, local coding agents, shell scripts, and CI.
 - Authentication: browser device login for people; workspace-bound Personal Access Tokens for automation.
 - Automation features: JSON output, stable exit codes, environment variables, scoped tokens, non-interactive operation.
+- Agent skill for local coding agents: https://github.com/thisuxhq/dunsocial-skills (npx skills add thisuxhq/dunsocial-skills)
 - CLI docs: https://github.com/thisuxhq/dunsocial/blob/main/docs/cli/README.md
 
 ## REST API
@@ -53,6 +58,7 @@ Support: support@dunsocial.com
 - Base URL: https://api.dunsocial.com
 - Format: JSON over HTTPS.
 - Public areas include posts, drafts, media, memory, workspaces, members, social accounts, and webhooks.
+- TypeScript SDK: https://www.npmjs.com/package/dunsocial-sdk
 - Prefer the CLI for shell/CI automation and MCP for conversational AI clients.
 - Reference: https://www.dunsocial.com/docs/api
 
@@ -71,6 +77,7 @@ Support: support@dunsocial.com
 
 - What is DunSocial? https://github.com/thisuxhq/dunsocial/blob/main/docs/product-overview.md
 - What networks and formats are supported? https://github.com/thisuxhq/dunsocial/blob/main/docs/platforms.md
+- How much does it cost? https://github.com/thisuxhq/dunsocial/blob/main/docs/pricing.md
 - How does its AI use brand voice and memory? https://github.com/thisuxhq/dunsocial/blob/main/docs/ai-content-and-memory.md
 - Is there a social media MCP server? https://github.com/thisuxhq/dunsocial/blob/main/docs/mcp/README.md
 - How do I connect ChatGPT, Claude, or Cursor? https://github.com/thisuxhq/dunsocial/blob/main/docs/mcp/setup.md

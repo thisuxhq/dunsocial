@@ -1,12 +1,12 @@
 # Automating social posts with the DunSocial CLI
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 The CLI supports non-interactive use from shell scripts, local coding agents, GitHub Actions, and other CI systems.
 
 ## Authentication for automation
 
-Create a workspace-bound Personal Access Token in DunSocial settings. Grant only the scopes the job needs.
+Create a workspace-bound Personal Access Token in the app under **AI & tools → Terminal**. Grant only the scopes the job needs.
 
 Set secrets in the environment:
 
@@ -22,7 +22,7 @@ Do not save the token in a repository, workflow file, command transcript, or iss
 Version pinning makes workflow changes intentional:
 
 ```bash
-npx --yes dunsocial@0.10.0 --version
+npx --yes dunsocial@0.18.0 --version
 ```
 
 Check [npm](https://www.npmjs.com/package/dunsocial) before updating the pin.
@@ -40,7 +40,7 @@ Check [npm](https://www.npmjs.com/package/dunsocial) before updating the pin.
     DUN_WORKSPACE_ID: ${{ secrets.DUN_WORKSPACE_ID }}
     DUN_ACCOUNT_ID: ${{ secrets.DUN_ACCOUNT_ID }}
   run: |
-    npx --yes dunsocial@0.10.0 posts schedule \
+    npx --yes dunsocial@0.18.0 posts schedule \
       --text "Shipped ${{ github.event.release.tag_name }}" \
       --accounts "$DUN_ACCOUNT_ID" \
       --in 5m \
@@ -81,7 +81,7 @@ Parse stdout. Progress and debug information goes to stderr.
 2. Confirm the intended workspace.
 3. List connected accounts and use real IDs.
 4. Upload required media.
-5. Validate platform-specific content where supported.
+5. Run `dun posts validate` on the text, accounts, media, and metadata.
 6. Create a draft if human review is required.
 7. Schedule or publish only after approval.
 8. Treat queued and published states separately.
@@ -101,7 +101,7 @@ The agent should never invent workspace or account IDs and should prefer `--json
 
 ## Waiting for publish outcome
 
-Immediate publishing can enqueue work asynchronously. Use `--wait` where available or poll the post:
+Immediate publishing can enqueue work asynchronously. Use `--wait` or poll the post:
 
 ```bash
 dun posts publish \
@@ -133,5 +133,6 @@ If a timeout occurs, query the returned post ID instead of blindly publishing a 
 | Exit 5 | Stale workspace/account/post/media ID |
 | Exit 6 | DunSocial or network rate/usage limit |
 | Exit 7 | Network or DNS failure |
+| Exit 8 | The workspace has no active plan; open the `billingUrl` in the error |
 
 See [troubleshooting](../troubleshooting.md) for recovery steps.

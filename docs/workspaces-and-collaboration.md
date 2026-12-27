@@ -1,6 +1,6 @@
 # Workspaces and collaboration
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 A workspace is the main DunSocial data and permission boundary. It groups the social accounts, posts, drafts, media, memory, members, timezone, and settings for a brand or team.
 
@@ -23,7 +23,7 @@ An account can belong to more than one workspace, but the content and connected 
 | Use already-connected accounts | Yes | Yes | Yes |
 | Connect or disconnect social accounts | Yes | Yes | No |
 | Invite or remove members | Yes | Yes | No |
-| Manage billing and seats | Yes | Yes | No |
+| Manage billing | Yes | Yes | No |
 | Change workspace settings | Yes | Yes | No |
 | Change member roles | Yes | No | No |
 | Transfer ownership | Yes | No | No |
@@ -37,15 +37,15 @@ Workspace members can collaborate through common resources:
 - Connected social accounts.
 - Drafts and publishing calendar.
 - Media gallery.
-- Shared AI Memory collections.
-- Workspace Voice Presets and personalization.
+- Shared facts (AI Memory).
+- The workspace style.
 - Publishing history and status.
 
-Private memory collections remain private to their owner.
+Facts marked “Only I can use it” and private memory collections stay private to their owner.
 
 ## Invitations and access changes
 
-Owners and admins can invite people as admins or members. The owner controls role changes. Members can be suspended or removed according to role rules.
+Owners and admins can invite people as admins or members, at no extra cost. The owner controls role changes. Members can be suspended or removed according to role rules.
 
 When a person no longer needs access, remove or suspend them and review any external credentials or automations they controlled.
 
@@ -55,8 +55,9 @@ The current owner can transfer ownership to an active workspace member. The new 
 
 ## Agent and token boundaries
 
-- MCP authorization is tied to the workspace selected during consent.
+- An MCP connection covers the workspaces picked during consent: one, several, or all.
 - CLI Personal Access Tokens are bound to one workspace.
+- Each workspace has its own plan.
 - API requests use workspace membership and scoped permissions.
 - Revoking a connection or token stops future access without disconnecting the social accounts from every other interface.
 

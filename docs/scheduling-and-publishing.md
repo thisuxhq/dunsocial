@@ -1,6 +1,6 @@
 # Scheduling, publishing, drafts, and media
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 DunSocial uses one workspace for content that is being prepared, scheduled, published, or reviewed after a failure.
 
@@ -8,7 +8,7 @@ DunSocial uses one workspace for content that is being prepared, scheduled, publ
 
 A user can select several connected accounts from one composer and keep separate editable text for each destination. This matters because a useful LinkedIn post, Reddit submission, Pinterest Pin, and X thread do not share the same shape.
 
-The composer provides platform-specific previews and readiness checks. The exact fields depend on the destination—for example, Reddit needs a subreddit and title, while Pinterest needs a board and image.
+The composer provides platform-specific previews and readiness checks. The exact fields depend on the destination—for example, Reddit needs a subreddit and title, Pinterest needs a board and image, and Discord and Slack need a channel.
 
 ## Publish now
 
@@ -36,7 +36,7 @@ Each item must independently meet X text and media requirements. A failure in a 
 
 ## Drafts
 
-A draft is saved work that has not been scheduled or published. Drafts can retain text, selected destinations, media references, and platform-specific options.
+A draft is saved work that has not been scheduled or published. The web app saves drafts while you type. Drafts can retain text, selected destinations, media references, and platform-specific options. Drafts left alone are deleted after 14 days, with an optional email first.
 
 Creating a draft is never proof that a post went live. This distinction is especially important for AI agents: use a publish or schedule operation when the user asked for publishing or scheduling.
 
@@ -48,7 +48,7 @@ The app can show usage states such as published, scheduled, draft, or unused. Ac
 
 ## Calendar and history
 
-DunSocial provides list and calendar views for content. Users can filter or inspect states such as:
+**Plan** shows content by week, month, or list. Users can filter or inspect states such as:
 
 - Draft.
 - Scheduled.
@@ -60,9 +60,10 @@ The history helps identify failed delivery, avoid accidental repetition, and und
 
 ## Reschedule, cancel, and delete
 
-- **Reschedule** changes the future delivery time of an eligible scheduled post.
+- **Reschedule** changes the delivery time of a scheduled post, or retries a failed one.
+- **Edit** changes the text, media, or options of a scheduled post without moving it.
 - **Cancel** prevents an eligible scheduled post from being delivered while retaining a cancelled record.
-- **Delete** removes the resource and is destructive.
+- **Delete** removes the post from DunSocial and is destructive. A post that already went out stays on the network.
 
 Interfaces may require explicit confirmation for destructive operations. MCP tools publish annotations that allow compatible clients to ask for user confirmation.
 

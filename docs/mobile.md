@@ -1,10 +1,10 @@
 # DunSocial mobile app
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
-DunSocial includes a native Android application connected to the same DunSocial account and workspaces as the web product.
+DunSocial has a native Android app on [Google Play](https://www.dunsocial.com/mobile), connected to the same DunSocial account and workspaces as the web product.
 
-The mobile client is intended for mobile access to core DunSocial resources and workflows, including workspaces, connected accounts, posts, drafts, media, memory, AI-assisted content, and analytics where available.
+The mobile client is intended for mobile access to core DunSocial resources and workflows, including workspaces, connected accounts, posts, drafts, media, memory, AI-assisted content, and analytics where available. There is no iPhone app in the App Store yet; the web app works in a phone browser.
 
 ## Shared workspace model
 
@@ -25,6 +25,6 @@ Do not describe offline composition as guaranteed offline publishing.
 
 ## Where to learn more
 
-- [DunSocial mobile product page](https://www.dunsocial.com/mobile)
+- [DunSocial on Google Play](https://www.dunsocial.com/mobile)
 - [Product overview](product-overview.md)
 - [Scheduling and publishing](scheduling-and-publishing.md)

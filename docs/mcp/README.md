@@ -1,14 +1,16 @@
 # DunSocial social media MCP server
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 DunSocial provides a hosted Model Context Protocol server that lets an authorized AI assistant work with the same social accounts, posts, drafts, media, memory, and workspaces as the DunSocial app.
 
 ## Endpoint
 
 ```text
-https://api.dunsocial.com/api/mcp
+https://mcp.dunsocial.com/mcp
 ```
+
+The earlier address, `https://api.dunsocial.com/api/mcp`, still works for connections that already use it.
 
 ## Current facts
 
@@ -17,22 +19,26 @@ https://api.dunsocial.com/api/mcp
 | Hosting | Hosted by DunSocial |
 | Transport | Streamable HTTP |
 | Authentication | OAuth |
-| Verified tool count | 43 |
-| Workspace model | User selects and authorizes one workspace during consent |
-| Tool areas | Posts, dedicated platform publishing, threads, drafts, memory, media, workspaces, accounts, Pinterest boards, personalization |
+| Verified tool count | 63, plus 4 prompts and 2 resources |
+| Registry name | `com.dunsocial/dunsocial` |
+| Workspace model | User picks one, several, or all of their workspaces during consent |
+| Tool areas | Posts, dedicated platform publishing, threads, drafts, analytics, posting times and ideas, memory, media, workspaces, accounts, boards and channels, personalization |
 
 ## What an assistant can do
 
 Depending on the granted permissions and workspace role, an assistant can:
 
-- List, inspect, schedule, publish, reschedule, cancel, and delete posts.
+- List, inspect, validate, schedule, publish, edit, reschedule, cancel, and delete posts.
 - Schedule and publish X threads.
-- Use dedicated Reddit, Instagram, TikTok, and Pinterest tools.
+- Use dedicated Reddit, Instagram, TikTok, Pinterest, Discord, and Slack tools.
+- Read post analytics, find good posting times, and get ideas.
+- Adapt one post for other networks and write alt text.
 - Create, edit, list, and delete drafts.
 - List, save, search, update, and delete AI Memory.
 - Upload and reuse media.
 - List workspaces, members, and connected social accounts.
-- List Pinterest boards before creating a Pin.
+- List or create Pinterest boards, and list Discord and Slack channels.
+- Get a checkout link to start a plan. It never charges by itself.
 - Read or update workspace writing personalization.
 
 ## Supported client category
@@ -63,7 +69,7 @@ MCP is especially useful when a user wants to say:
 ## Safety model
 
 - The connection uses OAuth instead of putting a long-lived token in a URL.
-- Authorization is bound to the selected workspace.
+- Authorization covers only the workspaces the user picked. With more than one, each call must name the workspace.
 - Tools require capability-specific scopes.
 - Publishing and deletion tools include annotations so compatible clients can request user interaction.
 - Connections can be revoked.
@@ -91,13 +97,28 @@ Use the dedicated TikTok tools for the limited-beta Direct Post video flow and p
 
 List boards first, upload exactly one image, then use a dedicated Pinterest schedule or publish tool with a real board ID.
 
+### Discord and Slack
+
+List channels first, then use the dedicated schedule or publish tool with a real channel ID.
+
+### Facebook Pages
+
+Use the generic tools with the Page account ID. Pages take text, one link, or photos, in limited beta.
+
 ### X threads
 
 Use the thread tools for an ordered sequence of 2–25 X posts.
 
+## Prompts and resources
+
+Clients that support them also get:
+
+- Prompts: `plan_week`, `repurpose_winner`, `recover_failed_posts`, `content_from_memories`.
+- Resources: `dunsocial://workspace/profile` and `dunsocial://workspace/queue-summary`.
+
 ## Next steps
 
 - [Connect an MCP client](setup.md)
-- [All 43 tools](tools.md)
+- [All 63 tools](tools.md)
 - [Security and privacy](../security-and-privacy.md)
 - [Known limitations](../limitations.md#mcp-client-limitations)

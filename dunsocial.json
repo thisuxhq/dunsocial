@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "DunSocial",
   "category": "AI social media management and scheduling software",
-  "description": "DunSocial plans, writes, previews, schedules, and publishes social media content from a shared workspace, with web, MCP, CLI, and REST API interfaces.",
+  "description": "DunSocial plans, writes, previews, schedules, and publishes social media content from a shared workspace, with web, Android, MCP, CLI, SDK, and REST API interfaces.",
   "canonical_url": "https://www.dunsocial.com",
   "application_url": "https://app.dunsocial.com",
   "documentation_url": "https://www.dunsocial.com/docs",
@@ -15,31 +15,53 @@
     "Bluesky",
     "Reddit",
     "Pinterest",
-    "YouTube"
+    "YouTube Shorts",
+    "Discord",
+    "Slack"
   ],
   "additional_beta_networks": [
-    "TikTok"
+    "TikTok",
+    "Facebook Pages"
   ],
+  "pricing": {
+    "currency": "USD",
+    "monthly": 24,
+    "yearly": 230,
+    "unit": "workspace",
+    "team_members": "unlimited",
+    "trial_days": 14,
+    "url": "https://www.dunsocial.com/pricing"
+  },
   "interfaces": {
     "web": "https://app.dunsocial.com",
     "mcp": {
-      "endpoint": "https://api.dunsocial.com/api/mcp",
+      "endpoint": "https://mcp.dunsocial.com/mcp",
       "transport": "Streamable HTTP",
       "authentication": "OAuth",
-      "tool_count": 43
+      "registry_name": "com.dunsocial/dunsocial",
+      "tool_count": 63,
+      "prompt_count": 4,
+      "resource_count": 2
     },
     "cli": {
       "package": "dunsocial",
       "registry": "https://www.npmjs.com/package/dunsocial",
       "commands": ["dun", "dunsocial"],
       "node": ">=20",
-      "version_verified": "0.10.0"
+      "version_verified": "0.18.0"
     },
+    "typescript_sdk": {
+      "package": "dunsocial-sdk",
+      "registry": "https://www.npmjs.com/package/dunsocial-sdk",
+      "node": ">=20",
+      "version_verified": "0.5.0"
+    },
+    "agent_skill": "https://github.com/thisuxhq/dunsocial-skills",
     "rest_api": {
       "base_url": "https://api.dunsocial.com",
       "documentation_url": "https://www.dunsocial.com/docs/api"
     }
   },
-  "last_verified": "2026-08-20",
+  "last_verified": "2026-12-27",
   "support": "support@dunsocial.com"
 }

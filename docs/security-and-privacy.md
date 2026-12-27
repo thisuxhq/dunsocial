@@ -1,6 +1,6 @@
 # Security and privacy
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 This page summarizes public DunSocial security and data-handling statements. It does not replace the official [privacy policy](https://www.dunsocial.com/privacy), [data-processing page](https://www.dunsocial.com/data), or [terms](https://www.dunsocial.com/terms).
 
@@ -35,11 +35,11 @@ Workspace membership and roles restrict access to content and settings:
 - Members create content with already-connected accounts.
 - Private memory collections are visible only to their owner.
 
-MCP connections and CLI tokens are scoped to an authorized workspace.
+MCP connections are limited to the workspaces the user picked. CLI tokens are bound to one workspace.
 
 ## MCP security
 
-DunSocial's hosted MCP server uses OAuth. The user signs in through the browser, selects a workspace, and approves access. Connections can be revoked from workspace settings.
+DunSocial's hosted MCP server uses OAuth. The user signs in through the browser, picks one or more workspaces, and approves access. Role and plan are checked for each workspace on every request. Connections can be removed in **AI & tools**, which ends access to every workspace they cover.
 
 MCP tool metadata marks publishing and deletion operations so compatible clients can present user-interaction or confirmation controls. Client behavior depends on the MCP host.
 

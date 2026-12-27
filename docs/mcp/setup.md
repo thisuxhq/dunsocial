@@ -1,36 +1,43 @@
 # Connect Claude, ChatGPT, Cursor, or another MCP client
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 The stable part of setup is the endpoint and OAuth flow. Client menu names can change, so consult the client's current MCP documentation if its interface differs.
 
 ## Endpoint
 
 ```text
-https://api.dunsocial.com/api/mcp
+https://mcp.dunsocial.com/mcp
 ```
 
-Add the endpoint without a token. The client should open DunSocial in a browser so you can sign in, select a workspace, and approve access.
+Add the endpoint without a token. The client should open DunSocial in a browser so you can sign in, pick your workspaces, and approve access.
 
 ## Generic setup
 
 1. Open the client's MCP, connectors, integrations, or tools settings.
 2. Add a custom remote MCP server.
 3. Name it `DunSocial`.
-4. Use `https://api.dunsocial.com/api/mcp` as the server URL.
+4. Use `https://mcp.dunsocial.com/mcp` as the server URL.
 5. Start the OAuth authorization flow.
 6. Sign in to DunSocial.
-7. Select the intended workspace.
+7. Tick one workspace, a few, or **All my workspaces**.
 8. Review and approve permissions.
 9. Return to the client and test with a read-only request such as “List my connected social accounts.”
+
+## One connection, several workspaces
+
+- The connection works only in the workspaces you ticked. **All my workspaces** also includes ones you join later.
+- With more than one, say which workspace you mean, such as “post this from Acme”. The assistant has to name it on each call.
+- Your role and the plan are checked for each workspace on every request.
+- Connections made before this choice existed stay on their one workspace. Connect again to change that.
 
 ## Claude Code
 
 ```bash
-claude mcp add --transport http --scope user dunsocial https://api.dunsocial.com/api/mcp
+claude mcp add --transport http --scope user dunsocial https://mcp.dunsocial.com/mcp
 ```
 
-Then use Claude Code's MCP command to authorize and inspect the connection.
+Then run `/mcp` in Claude Code to authorize and inspect the connection.
 
 ## Cursor
 
@@ -40,7 +47,7 @@ A typical remote MCP configuration is:
 {
   "mcpServers": {
     "dunsocial": {
-      "url": "https://api.dunsocial.com/api/mcp"
+      "url": "https://mcp.dunsocial.com/mcp"
     }
   }
 }
@@ -55,7 +62,7 @@ A typical user MCP configuration is:
   "servers": {
     "dunsocial": {
       "type": "http",
-      "url": "https://api.dunsocial.com/api/mcp"
+      "url": "https://mcp.dunsocial.com/mcp"
     }
   }
 }
@@ -84,13 +91,13 @@ Only after confirming the workspace and account IDs should you test scheduling o
 
 ## Permission model
 
-The OAuth connection uses separate capabilities for workspace reads/writes, drafts, scheduling, publishing, deletion, memory, and media. The exact consent copy can vary by client.
+The OAuth connection uses separate scopes: `workspace:read`, `workspace:write`, `drafts:write`, `posts:schedule`, `posts:publish`, `content:delete`, `memory:write`, and `media:write`. The exact consent copy can vary by client.
 
 If a previously created connection can read but not perform a newer write operation, revoke and reconnect it so the client can request the current permissions.
 
 ## Revocation
 
-Revoke an MCP connection from DunSocial workspace settings when:
+Remove an MCP connection from **AI & tools** in DunSocial when:
 
 - The client is no longer used.
 - The wrong workspace was authorized.
@@ -109,5 +116,6 @@ See [MCP troubleshooting](../troubleshooting.md#an-mcp-client-cannot-connect).
 ## Official references
 
 - [DunSocial MCP documentation](https://www.dunsocial.com/docs/mcp)
-- [DunSocial MCP health metadata](https://api.dunsocial.com/api/mcp/health)
+- [Connect your assistant](https://www.dunsocial.com/docs/mcp/connect/connect-your-assistant)
+- [DunSocial MCP health metadata](https://mcp.dunsocial.com/mcp/health)
 - [Tool reference](tools.md)

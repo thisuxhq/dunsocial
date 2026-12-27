@@ -1,8 +1,8 @@
 # DunSocial CLI (`dun`)
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
-The DunSocial CLI is a command-line client for managing the same workspaces, accounts, posts, drafts, media, memory, and personalization used by the DunSocial app.
+The DunSocial CLI is a command-line client for managing the same workspaces, accounts, posts, drafts, media, analytics, memory, and personalization used by the DunSocial app.
 
 ## Package facts
 
@@ -11,7 +11,7 @@ The DunSocial CLI is a command-line client for managing the same workspaces, acc
 | npm package | [`dunsocial`](https://www.npmjs.com/package/dunsocial) |
 | Commands | `dun`, `dunsocial` |
 | Node.js | 20 or newer |
-| Verified version | `0.10.0` on 2026-08-20; check npm for the latest release |
+| Verified version | `0.18.0` on 2026-12-27; check npm for the latest release |
 | API | `https://api.dunsocial.com` |
 | Primary audience | Terminal users, local coding agents, scripts, CI |
 
@@ -40,7 +40,7 @@ The CLI starts a browser device-authorization flow. Use `--no-browser` when the 
 
 ### CI and local agents
 
-Create a workspace-bound Personal Access Token in DunSocial settings, then set:
+Create a workspace-bound Personal Access Token in the app under **AI & tools → Terminal**, then set:
 
 ```bash
 export DUN_TOKEN=your_token
@@ -95,6 +95,12 @@ dun skill install cursor
 
 Supported targets also include Pi, OpenCode, generic Agents-compatible locations, Copilot, Windsurf, Goose, Gemini, Amp, Grok, Continue, and Antigravity.
 
+The same skill, updated separately from the npm package, is public at [thisuxhq/dunsocial-skills](https://github.com/thisuxhq/dunsocial-skills):
+
+```bash
+npx skills add thisuxhq/dunsocial-skills
+```
+
 Restart or open a new agent session after installing a skill.
 
 ## Output and exit behavior
@@ -102,8 +108,12 @@ Restart or open a new agent session after installing a skill.
 - `--json` returns machine-readable output.
 - Non-interactive/CI output defaults are automation-friendly.
 - Progress and debugging are written to stderr.
-- Stable exit codes distinguish usage, auth, permission, validation, not-found, rate-limit, and network failures.
+- Stable exit codes distinguish usage, auth, permission, validation, not-found, rate-limit, network, and payment failures.
 - Destructive commands require `--yes` unless non-interactive CI behavior is explicitly enabled.
+
+## Updates
+
+A global install on a person's terminal upgrades itself after a successful command, except for major versions. Agents, CI, `--json`, and `npx` never auto-update. Turn it off with `DUN_UPDATE=0` or `--no-update`.
 
 ## Configuration
 
@@ -121,6 +131,8 @@ Common environment variables:
 - `DUN_CONFIG`
 - `DUN_JSON=1`
 - `DUN_DEBUG=1`
+- `DUN_UPDATE=0`
+- `NO_COLOR=1`
 - `CI=1`
 
 ## Next steps

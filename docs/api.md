@@ -1,6 +1,6 @@
 # DunSocial REST API
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 DunSocial provides a public, app-facing REST API for custom applications and integrations.
 
@@ -20,6 +20,8 @@ Requests and responses use JSON over HTTPS. Most content routes require a bearer
 - Drafts.
 - Media upload and gallery assets.
 - AI Memory collections and semantic search.
+- Post validation without publishing.
+- Post analytics.
 - AI-assisted operations available to signed-in app sessions.
 - Connected social accounts.
 - Webhook endpoints and deliveries.
@@ -59,24 +61,51 @@ curl https://api.dunsocial.com/api/posts \
   -H "X-Workspace-Id: $DUN_WORKSPACE_ID"
 ```
 
-## Choosing API, CLI, or MCP
+## TypeScript SDK
+
+[`dunsocial-sdk`](https://www.npmjs.com/package/dunsocial-sdk) is a small typed client over the same API. It runs on Node.js 20+, Bun, and Cloudflare Workers.
+
+```bash
+npm install dunsocial-sdk
+```
+
+```ts
+import { DunSocial } from 'dunsocial-sdk';
+
+const dun = new DunSocial({
+  token: process.env.DUN_TOKEN,
+  workspaceId: process.env.DUN_WORKSPACE_ID
+});
+
+await dun.posts.schedule({
+  content: 'Shipping from the SDK.',
+  socialAccountIds: ['ACCOUNT_ID'],
+  scheduledAt: new Date(Date.now() + 60 * 60 * 1000)
+});
+```
+
+It also verifies signed webhooks. See the [SDK docs](https://www.dunsocial.com/docs/sdk).
+
+## Choosing API, SDK, CLI, or MCP
 
 | Need | Recommended interface |
 | --- | --- |
 | Chat with an AI assistant and let it discover tools | MCP |
 | Run a command in a terminal, local agent, or CI | CLI |
+| Post from a TypeScript or JavaScript app | SDK |
 | Build a custom integration with exact HTTP control | REST API |
 | React to publish outcomes | Webhooks |
 
 ## Errors and limits
 
-The API uses normal HTTP status codes for validation, authentication, authorization, missing resources, conflicts, payload limits, rate limits, and server errors. Clients should retry rate limits and temporary server failures with backoff, but should not retry authorization failures without changing credentials or scope.
+The API uses normal HTTP status codes for validation, authentication, authorization, missing resources, conflicts, payload limits, rate limits, and server errors. A workspace without a plan returns 402 with a billing link. Clients should retry rate limits and temporary server failures with backoff, but should not retry authorization failures without changing credentials or scope.
 
 Social network limits can apply in addition to DunSocial API limits.
 
 ## Reference
 
 - [Full public API documentation](https://www.dunsocial.com/docs/api)
+- [OpenAPI document](https://api.dunsocial.com/api/openapi.json)
 - [CLI](cli/README.md)
 - [MCP](mcp/README.md)
 - [Webhooks](analytics-and-integrations.md#webhooks)

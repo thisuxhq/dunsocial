@@ -1,115 +1,77 @@
-# AI writing, Voice Presets, and AI Memory
+# AI writing, your style, and facts
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
-DunSocial's AI features are designed to help with social content while keeping a person in control of what is published. AI is optional: the composer, previews, drafts, and scheduling can be used without it.
+DunSocial's AI helps with a post while a person decides what goes out. AI is optional: writing, previews, drafts, and scheduling work without it.
 
-## AI-assisted content creation
+## Writing with AI
 
-Users can start with a topic, rough thought, spoken note, URL, or research question and turn it into editable social content. Supported workflows include:
+In **Write**, a user can:
 
-- Generating a first draft.
-- Generating different versions for different networks.
-- Creating X threads.
-- Rewriting for a chosen tone or style.
-- Turning voice input into a draft.
-- Using a URL as context.
-- Using live research where available.
-- Generating daily starting ideas from saved context.
+- Ask for an idea on a blank post and pick one to start from.
+- Start from a link. DunSocial reads the page and suggests posts.
+- Use **Ask AI** to change a draft, such as “make it shorter” or “less formal”. The new version appears next to the original, to use or discard.
+- Write one network's version another way, or shorten it to fit that network's limit.
 
-Generated text remains editable. DunSocial's terms state that users are responsible for reviewing and publishing AI output.
+The original words can be brought back with Undo. Users are responsible for reviewing AI output before publishing.
 
-## Voice Presets
+## Style: how it should sound
 
-A Voice Preset defines how content should sound. A preset can capture tone, style, structure, personality, phrasing preferences, and other writing rules.
+Style lives in **Library → Style** and applies to the whole workspace. Set it in one of two ways:
 
-Examples of separate presets in one workspace might include:
+- **Learn from my posts** reads posts already published and writes a description to approve.
+- **Say how I sound** takes a few words, such as “short sentences, no hype”.
 
-- A concise product-update voice.
-- A personal founder voice.
-- A formal company-announcement voice.
-- A community-oriented voice.
+The MCP server, CLI, and API call this *personalization*. Older DunSocial material describes Voice Presets; the current web app has one style per workspace.
 
-Voice Presets answer **how should this be written?**
+## Facts: what it should know
 
-## AI Memory
+Facts live in **Library → Facts**. The MCP server, CLI, and API call them *memories*. Useful facts include:
 
-AI Memory stores facts and guidance that should remain available across writing sessions. Useful memories include:
-
-- Product facts and current positioning.
-- Audience definitions.
+- Product details and current prices.
+- Who the audience is.
 - Words or claims to use or avoid.
-- Examples of preferred writing.
-- Brand boundaries and corrected facts.
-- Recurring campaign context.
+- Corrections to something the AI got wrong.
 
-Memory answers **what should the writer know?**
-
-## Semantic retrieval
-
-Memories are grouped into collections. When a user chooses relevant collections, DunSocial can search for notes related to the prompt even when the prompt does not use the exact same words. This is semantic retrieval.
-
-That design helps avoid putting an entire brand handbook into every prompt. The system can retrieve a smaller set of relevant facts for the current draft.
-
-## Private and shared collections
-
-- **Shared collections** are available to the workspace and help teammates write from the same facts.
-- **Private collections** are visible only to the user who owns them.
-
-Use shared collections for stable brand information. Use private collections for personal notes or context that should not be shared with the team.
-
-## Voice versus memory
+Facts can be typed, or imported from a link or a text file and then reviewed.
 
 | Concept | Stores | Example |
 | --- | --- | --- |
-| Voice Preset | How to write | “Use short sentences, be direct, avoid hype.” |
-| AI Memory | What to know | “The product supports eight primary social networks.” |
+| Style | How to write | “Short sentences, direct, no hype.” |
+| Facts | What to know | “The plan costs $24 a month.” |
 
-A single memory collection can be used with several Voice Presets, and one Voice Preset can be used with different collections.
+## Semantic retrieval
 
-## Daily Ideas
+DunSocial looks for the facts that fit a post by meaning, even when the wording is different. It uses the relevant ones instead of putting every fact into every prompt.
 
-Daily Ideas provides starting points when a user does not know what to publish. The product can use saved expertise and brand context to make those suggestions more specific than a generic prompt list.
+## Shared and private facts
 
-## Voice-to-post
+- **Shared** is the default. Everyone in the workspace writes from the same facts.
+- **Only I can use it** keeps a fact private to the person who added it.
 
-Voice-to-post transcribes a recording and turns the transcript into an editable draft. The user can then apply voice and memory context, create platform-specific versions, review them, and schedule or publish.
+The web app no longer asks people to sort facts into collections. Collections still exist for assistants and scripts through MCP, the CLI, and the API.
 
-## URL analysis and live research
+## Using memory from agents
 
-Where enabled, a user can provide a URL or ask the AI to research current information while drafting. Retrieved information should still be checked before publishing, especially for time-sensitive claims.
+An authorized assistant or local agent can list, create, update, and delete collections, save one or several memories, search by meaning, and delete memories.
 
-## Using AI Memory from agents
+An agent should list collections before using collection IDs, and should not assume that every workspace member can read a private collection.
 
-The hosted MCP server and CLI expose memory operations so an authorized assistant or local agent can:
-
-- List collections.
-- Save one or several memories.
-- Search selected collections semantically.
-- Update or delete memories.
-
-An agent should list collections before using collection IDs and should not assume that every workspace member can read a private collection.
+Four MCP tools also use AI or workspace results directly: `get_daily_ideas`, `get_best_posting_times`, `repurpose_content`, and `generate_alt_text`.
 
 ## Privacy and control
 
-DunSocial's public privacy material states that:
-
-- Workspace content is not used to train public or shared AI models.
-- Relevant data may be sent to AI providers only to perform the requested AI feature.
-- Memory can be edited or deleted.
-- Workspace and role boundaries control shared access.
+DunSocial's public privacy policy states that workspace content is not used to train public or shared AI models. Relevant data may be sent to AI providers to perform a requested feature. Facts can be edited or deleted.
 
 The official [privacy policy](https://www.dunsocial.com/privacy) and [data-processing page](https://www.dunsocial.com/data) are controlling sources.
 
 ## Good practices
 
-- Keep each memory focused on one fact.
-- Date facts that change frequently.
-- Save corrections when an AI draft gets something wrong.
-- Separate brand facts from voice guidance.
-- Use private collections for personal context.
-- Review retrieved facts and generated text before publishing.
-- Remove outdated memories instead of leaving contradictory guidance.
+- Keep each fact about one thing.
+- Update facts that change, such as prices.
+- When a draft gets something wrong, save the right answer as a fact.
+- Keep style and facts separate.
+- Read every draft before publishing.
 
 ## Related pages
 

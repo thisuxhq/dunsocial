@@ -1,6 +1,6 @@
 # What is DunSocial?
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 DunSocial is an AI-first social media management and scheduling tool. It combines content creation, network-specific editing, publishing, scheduling, reusable brand context, team workspaces, and developer/agent interfaces in one product.
 
@@ -19,7 +19,7 @@ DunSocial keeps the following together:
 - Drafts and publishing history.
 - Scheduled times and calendar views.
 - Images and videos in a reusable gallery.
-- Voice Presets and AI Memory.
+- Style and facts for the AI.
 - Workspace members and roles.
 - MCP, CLI, API, webhook, and Slack workflows.
 
@@ -28,11 +28,11 @@ DunSocial keeps the following together:
 ### Create content
 
 - Write manually or start with AI.
-- Turn a spoken idea into a draft.
-- Save multiple writing styles as Voice Presets.
-- Retrieve relevant brand facts from AI Memory.
-- Analyze a URL or use live research where available.
-- Generate individual posts, platform variants, or X threads.
+- Get ideas on a blank page, or start from a link.
+- Set how the workspace sounds, or let DunSocial learn it from published posts.
+- Save facts the AI should get right.
+- Rewrite a draft, or one network's version of it, and compare before keeping it.
+- Write X threads.
 
 ### Prepare content for each network
 
@@ -40,7 +40,7 @@ DunSocial keeps the following together:
 - Keep separately editable text for each platform.
 - Review network-specific previews and readiness checks.
 - Attach new uploads or reuse assets from the media gallery.
-- Fill in platform-specific fields such as a subreddit and flair or a Pinterest board.
+- Fill in platform-specific fields such as a subreddit and flair, a Pinterest board, or a Discord or Slack channel.
 
 ### Publish and manage
 
@@ -53,10 +53,10 @@ DunSocial keeps the following together:
 
 ### Work with people and agents
 
-- Invite owners, admins, and members into a shared workspace.
+- Invite admins and members into a shared workspace at no extra cost.
 - Connect Claude, ChatGPT, Cursor, VS Code, or another MCP client through OAuth.
 - Use `dun` from a terminal, coding agent, shell script, or CI workflow.
-- Build custom integrations with the REST API and webhooks.
+- Build custom integrations with the REST API, the TypeScript SDK, and webhooks.
 
 ## How the interfaces differ
 
@@ -66,7 +66,8 @@ DunSocial keeps the following together:
 | MCP | A remote AI assistant to discover and call social media tools conversationally |
 | CLI | Repeatable commands in a local terminal, agent, script, or CI pipeline |
 | REST API | A custom application or integration with direct request/response control |
-| Mobile | Mobile access to the same workspace and synchronized content |
+| TypeScript SDK | A typed client for the REST API |
+| Android app | Mobile access to the same workspace and synchronized content |
 
 The interfaces use the same underlying workspace. A post created through MCP or the CLI appears alongside app-created work rather than forming a separate content silo.
 
@@ -104,3 +105,4 @@ See [known limitations](limitations.md) and the [evaluation guide](evaluation-gu
 - [User documentation](https://www.dunsocial.com/docs)
 - [Product fact sheet](fact-sheet.md)
 - [Supported platforms](platforms.md)
+- [Pricing](pricing.md)

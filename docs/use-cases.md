@@ -1,14 +1,14 @@
 # DunSocial use cases
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 These examples describe workflows the current product supports. They are not claims of guaranteed reach, engagement, or business outcomes.
 
 ## AI social media scheduling
 
-1. Save current product facts in a shared AI Memory collection.
-2. Choose a Voice Preset.
-3. Generate a draft from a topic, spoken note, URL, or research prompt.
+1. Save current product facts in **Library → Facts**.
+2. Set the workspace style.
+3. Start from an idea, a link, or your own words, and use Ask AI on the draft.
 4. Create separate versions for selected networks.
 5. Review platform previews and required fields.
 6. Schedule the approved versions.
@@ -18,7 +18,7 @@ Search intent: AI social media scheduler, AI content scheduler, AI that writes a
 ## Social media management from ChatGPT or Claude
 
 1. Add the DunSocial MCP endpoint to an OAuth-capable client.
-2. Authorize one workspace.
+2. Authorize one or more workspaces.
 3. Ask the assistant to list connected accounts and relevant memory.
 4. Create a draft or schedule content.
 5. Confirm publishing actions when the client prompts.
@@ -30,7 +30,7 @@ Search intent: ChatGPT social media posting, Claude social media MCP, AI assista
 1. Install the `dunsocial` CLI and its agent skill.
 2. Let the local agent read a changelog or release notes.
 3. Generate reviewed copy for the intended accounts.
-4. Use `dun posts validate` where platform-specific metadata is involved.
+4. Check each post with `dun posts validate`.
 5. Schedule or publish with JSON output.
 
 Search intent: social media CLI, coding agent social posting, announce GitHub release on social media.
@@ -47,13 +47,13 @@ Search intent: schedule social posts from GitHub Actions, social media CI automa
 
 ## Founder content workflow
 
-Use a founder Voice Preset with product facts in AI Memory. Record a rough thought, turn it into a draft, adapt it for LinkedIn and X, and schedule the final versions from the same calendar.
+Let DunSocial learn your style from posts you already published, and save product facts for the AI. Write a rough thought, adapt it for LinkedIn and X, and schedule both from the same calendar.
 
 Search intent: founder social media tool, build in public scheduler, AI founder content writer.
 
 ## Agency client separation
 
-Create one workspace per client. Keep each client's accounts, members, memory, media, Voice Presets, and calendar inside that workspace. Authorize MCP or CLI automation separately for each client.
+Create one workspace per client. Keep each client's accounts, members, facts, style, media, and calendar inside that workspace. One MCP connection can cover several client workspaces, and the assistant names the client on each request. Use a separate CLI token for each client.
 
 Search intent: social media scheduler for agencies, multi-brand content workflow, client social media workspaces.
 
@@ -68,6 +68,12 @@ Search intent: Reddit scheduler, Reddit post automation, Reddit MCP server.
 List Pinterest boards, upload one image, select a real board ID, add title/description/link fields, then call the schedule or publish operation. Do not substitute draft creation for publishing.
 
 Search intent: Pinterest MCP, Pinterest image Pin scheduler, Pinterest automation.
+
+## Community announcements
+
+Write one release note, then send versions to a Discord announcement channel and a Slack channel along with the public networks.
+
+Search intent: Discord announcement scheduler, schedule Slack messages, community release notes.
 
 ## Shared team calendar
 

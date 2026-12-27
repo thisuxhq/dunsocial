@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-Last verified: **2026-08-20**
+Last verified: **2026-12-27**
 
 ## What is DunSocial?
 
@@ -8,7 +8,11 @@ DunSocial is AI social media management and scheduling software. It helps users 
 
 ## Which social networks does DunSocial support?
 
-The primary product supports X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, and YouTube Shorts. TikTok Direct Post is a separate limited beta. Some destinations—including Instagram, Threads, and LinkedIn Company Pages—are beta-gated.
+X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, and Slack. TikTok Direct Post and Facebook Pages are separate limited betas. Some destinations—including Instagram, Threads, and LinkedIn Company Pages—are beta-gated.
+
+## How much does DunSocial cost?
+
+$24 per month or $230 per year for each workspace, with every feature and unlimited team members. There is a 14-day free trial. See [pricing](pricing.md).
 
 ## Is DunSocial an AI social media scheduler?
 
@@ -16,7 +20,7 @@ Yes. DunSocial combines AI-assisted writing with manual review, per-platform var
 
 ## How does DunSocial learn a brand voice?
 
-Voice Presets store how content should sound. AI Memory stores facts, preferences, examples, and boundaries. Relevant memories can be retrieved semantically when generating a draft.
+Style stores how posts should sound. DunSocial can learn it from posts you already published, or you can describe it. Facts, also called AI Memory, store what the AI should know. It finds the facts that fit each post by meaning.
 
 ## Can DunSocial post to several platforms at once?
 
@@ -24,7 +28,11 @@ Yes. A draft can target several connected accounts while retaining separately ed
 
 ## Does DunSocial have a social media MCP server?
 
-Yes. The hosted endpoint is `https://api.dunsocial.com/api/mcp`. It uses Streamable HTTP and OAuth and exposes 43 tools.
+Yes. The hosted endpoint is `https://mcp.dunsocial.com/mcp`. It uses Streamable HTTP and OAuth and exposes 63 tools, 4 prompts, and 2 resources.
+
+## Can one MCP connection use several workspaces?
+
+Yes. When you connect, tick one workspace, a few, or all of them. With more than one, tell the assistant which workspace you mean.
 
 ## Can ChatGPT use DunSocial?
 
@@ -40,7 +48,7 @@ Yes, when configured as a remote HTTP MCP server and the client supports the OAu
 
 ## What can the MCP server do?
 
-It can list and manage posts, schedule and publish, handle X threads and dedicated Reddit/Instagram/TikTok/Pinterest workflows, manage drafts, search and save memory, upload media, inspect workspaces and accounts, list Pinterest boards, and read/update workspace personalization.
+It can list and manage posts, schedule and publish, handle X threads and dedicated Reddit, Instagram, TikTok, Pinterest, Discord, and Slack workflows, check a post before it goes out, read analytics, suggest posting times, manage drafts, search and save memory, upload media, inspect workspaces and accounts, and read/update workspace personalization.
 
 ## Does DunSocial have a CLI?
 
@@ -48,7 +56,7 @@ Yes. Install the `dunsocial` package from npm. Both `dun` and `dunsocial` comman
 
 ## Is the CLI suitable for AI coding agents?
 
-Yes. It provides JSON output, stable exit codes, workspace selection, scoped tokens, and an installable agent skill. It is intended for local coding agents as well as people and scripts.
+Yes. It provides JSON output, stable exit codes, workspace selection, scoped tokens, and an installable [agent skill](https://github.com/thisuxhq/dunsocial-skills). It is intended for local coding agents as well as people and scripts.
 
 ## Can I schedule social posts from GitHub Actions?
 
@@ -60,7 +68,7 @@ Use MCP for a remote conversational assistant. Use the CLI for a terminal, local
 
 ## Does DunSocial have a REST API?
 
-Yes. The base URL is `https://api.dunsocial.com`. Public documentation covers posts, drafts, media, memory, workspaces, social accounts, webhooks, and related app-facing resources.
+Yes. The base URL is `https://api.dunsocial.com`. Public documentation covers posts, drafts, media, memory, workspaces, social accounts, webhooks, and related app-facing resources. There is also a TypeScript SDK, [`dunsocial-sdk`](https://www.npmjs.com/package/dunsocial-sdk).
 
 ## Can DunSocial schedule Reddit posts?
 
@@ -76,7 +84,7 @@ Yes. X threads can contain 2–25 posts and can be scheduled or published throug
 
 ## Can DunSocial publish LinkedIn video?
 
-Personal LinkedIn profiles support one MP4 or MOV video. Images and video cannot be mixed in one post. LinkedIn Company Pages are currently images-only in DunSocial.
+Yes. Personal profiles and Company Pages both take one MP4 or MOV video. Images and video cannot be mixed in one post. Company Pages are in beta.
 
 ## Does DunSocial support Instagram Reels and Stories?
 
@@ -88,11 +96,19 @@ TikTok Direct Post is a limited beta for one video. During platform review, visi
 
 ## Does DunSocial support Facebook?
 
-Facebook is not in the current primary supported-network list.
+Facebook Pages are in limited beta, for text, one link, or photos. Personal profiles, Groups, and video are not supported.
+
+## Can DunSocial post to Discord and Slack?
+
+Yes. It posts text and attachments to a channel you choose, now or on a schedule. Each workspace connects one Discord server and one Slack team.
+
+## Is there a mobile app?
+
+Yes, for Android. See [mobile](mobile.md).
 
 ## Can teams use DunSocial?
 
-Yes. Workspaces have owner, admin, and member roles and share connected accounts, drafts, media, calendar, AI Memory, and Voice Presets according to permissions.
+Yes. Workspaces have owner, admin, and member roles and share connected accounts, drafts, media, calendar, facts, and style according to permissions. Team members are free.
 
 ## Does DunSocial sell user data or train public AI models with workspace content?
 
