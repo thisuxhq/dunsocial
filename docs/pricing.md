@@ -9,7 +9,7 @@ DunSocial has one plan. It is billed per workspace.
 | Monthly | $24 per month |
 | Yearly | $230 per year |
 | Team members | Unlimited, at no extra cost |
-| Free trial | 14 days; a card is required to start, and nothing is charged until the trial ends |
+| Free trial | 7 days; a card is required to start, and nothing is charged until the trial ends |
 
 ## What is included
 

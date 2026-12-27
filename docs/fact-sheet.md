@@ -15,7 +15,7 @@ This page is the shortest authoritative summary of public DunSocial product fact
 | Website | [www.dunsocial.com](https://www.dunsocial.com) |
 | App | [app.dunsocial.com](https://app.dunsocial.com) |
 | User docs | [www.dunsocial.com/docs](https://www.dunsocial.com/docs) |
-| Price | $24 per month or $230 per year per workspace; unlimited team members; 14-day free trial ([pricing](pricing.md)) |
+| Price | $24 per month or $230 per year per workspace; unlimited team members; 7-day free trial ([pricing](pricing.md)) |
 | Support | [support@dunsocial.com](mailto:support@dunsocial.com) |
 
 ## Supported networks
