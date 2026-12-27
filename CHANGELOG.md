@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 1.1.1 — 2026-12-27
+
+- CLI: updated for `dunsocial` 0.19.0, which adds `dun subscribe` to start a plan from the terminal.
+
 ## 1.1.0 — 2026-12-27
 
 - Networks: added Discord and Slack (ten supported networks) and Facebook Pages (limited beta).

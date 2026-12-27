@@ -24,7 +24,7 @@ Network limits still apply, such as X's monthly posting cap.
 - A plan can be stopped at any time and keeps working until the end of the paid period.
 - There is no free plan after the trial.
 - People who subscribed at an earlier price keep it while their subscription stays active.
-- An MCP assistant can fetch a checkout link with `start_subscription`. It never charges by itself.
+- An MCP assistant can fetch a checkout link with `start_subscription`, and the CLI can with `dun subscribe`. Neither charges by itself.
 - Approved open source projects can apply for one free year through the [open source program](https://www.dunsocial.com/oss).
 
 ## Sources

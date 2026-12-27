@@ -48,7 +48,7 @@
       "registry": "https://www.npmjs.com/package/dunsocial",
       "commands": ["dun", "dunsocial"],
       "node": ">=20",
-      "version_verified": "0.18.0"
+      "version_verified": "0.19.0"
     },
     "typescript_sdk": {
       "package": "dunsocial-sdk",

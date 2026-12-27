@@ -22,7 +22,7 @@ Do not save the token in a repository, workflow file, command transcript, or iss
 Version pinning makes workflow changes intentional:
 
 ```bash
-npx --yes dunsocial@0.18.0 --version
+npx --yes dunsocial@0.19.0 --version
 ```
 
 Check [npm](https://www.npmjs.com/package/dunsocial) before updating the pin.
@@ -40,7 +40,7 @@ Check [npm](https://www.npmjs.com/package/dunsocial) before updating the pin.
     DUN_WORKSPACE_ID: ${{ secrets.DUN_WORKSPACE_ID }}
     DUN_ACCOUNT_ID: ${{ secrets.DUN_ACCOUNT_ID }}
   run: |
-    npx --yes dunsocial@0.18.0 posts schedule \
+    npx --yes dunsocial@0.19.0 posts schedule \
       --text "Shipped ${{ github.event.release.tag_name }}" \
       --accounts "$DUN_ACCOUNT_ID" \
       --in 5m \
@@ -133,6 +133,6 @@ If a timeout occurs, query the returned post ID instead of blindly publishing a 
 | Exit 5 | Stale workspace/account/post/media ID |
 | Exit 6 | DunSocial or network rate/usage limit |
 | Exit 7 | Network or DNS failure |
-| Exit 8 | The workspace has no active plan; open the `billingUrl` in the error |
+| Exit 8 | The workspace has no active plan; run `dun subscribe --yearly` (or `--monthly`) for a checkout link, or open the `billingUrl` in the error |
 
 See [troubleshooting](../troubleshooting.md) for recovery steps.

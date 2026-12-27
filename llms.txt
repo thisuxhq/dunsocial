@@ -46,7 +46,7 @@ Support: support@dunsocial.com
 - Install: npm install -g dunsocial
 - Binaries: dun, dunsocial
 - Runtime: Node.js 20 or newer
-- Current verified npm version: 0.18.0 on 2026-12-27. Check npm for the latest version.
+- Current verified npm version: 0.19.0 on 2026-12-27. Check npm for the latest version.
 - Intended uses: terminal, local coding agents, shell scripts, and CI.
 - Authentication: browser device login for people; workspace-bound Personal Access Tokens for automation.
 - Automation features: JSON output, stable exit codes, environment variables, scoped tokens, non-interactive operation.

@@ -30,8 +30,8 @@ If two sources differ, the public claim is narrowed until it is true in both, or
 | MCP uses OAuth and Streamable HTTP | [MCP setup docs](https://www.dunsocial.com/docs/mcp/getting-started/authentication) | MCP HTTP route and authorization middleware |
 | CLI package is `dunsocial` | [npm](https://www.npmjs.com/package/dunsocial) | CLI package manifest |
 | CLI requires Node.js 20+ | [npm package metadata](https://www.npmjs.com/package/dunsocial) | CLI package manifest |
-| CLI current verified version is 0.18.0 | [npm](https://www.npmjs.com/package/dunsocial) | Live npm registry on 2026-12-27 |
-| CLI commands and flags | [CLI docs](https://www.dunsocial.com/docs/cli) | Help output of the published 0.18.0 package |
+| CLI current verified version is 0.19.0 | [npm](https://www.npmjs.com/package/dunsocial) | Live npm registry on 2026-12-27 |
+| CLI commands and flags | [CLI docs](https://www.dunsocial.com/docs/cli) | Help output of the published 0.19.0 package |
 | TypeScript SDK | [npm](https://www.npmjs.com/package/dunsocial-sdk) | Live npm registry on 2026-12-27 |
 | REST API base and public areas | [API docs](https://www.dunsocial.com/docs/api) | Public route implementations and API docs |
 | Workspaces and roles | [Roles documentation](https://www.dunsocial.com/docs/workspaces-and-team/roles-and-permissions) | Shared permission helpers and workspace routes |
@@ -49,8 +49,6 @@ The 2026-12-27 update checked these areas:
 - Help output of the published CLI package, and npm metadata for the CLI and SDK.
 - Live pricing, FAQ, and product-facts pages.
 - The public privacy policy.
-
-Some website pages still list LinkedIn Company Pages as images only. This repository follows the product docs and validation rules, which accept one video.
 
 ## Excluded information
 

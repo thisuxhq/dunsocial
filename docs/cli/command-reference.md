@@ -2,7 +2,7 @@
 
 Last verified: **2026-12-27**
 
-Use `dun <command> --help` for the current installed version. This page summarizes version `0.18.0` as verified on 2026-12-27.
+Use `dun <command> --help` for the current installed version. This page summarizes version `0.19.0` as verified on 2026-12-27.
 
 ## Authentication
 
@@ -24,6 +24,15 @@ dun workspace current
 ```
 
 `workspaces` is accepted as an alias of `workspace`.
+
+## Start a plan
+
+```bash
+dun subscribe --yearly
+dun subscribe --monthly --wait --json
+```
+
+Returns a checkout link with the price and the free trial. It never charges by itself: someone has to pay on that page. `--wait` ends when the plan is on. Owners and admins only; an access token needs the `workspace:write` scope.
 
 ## Connected accounts
 

@@ -105,7 +105,7 @@ The named clients in DunSocial's public materials include Claude, ChatGPT, Curso
 | Package registry | npm |
 | Executables | `dun`, `dunsocial` |
 | Node.js requirement | 20 or newer |
-| Verified version | `0.18.0` on 2026-12-27; npm is authoritative for the latest release |
+| Verified version | `0.19.0` on 2026-12-27; npm is authoritative for the latest release |
 | Human authentication | Browser device login |
 | Automation authentication | Workspace-bound Personal Access Token |
 | Automation output | JSON mode and stable exit codes |

@@ -84,7 +84,7 @@ Immediate publishing is asynchronous. `scheduled` can mean queued for delivery. 
 
 ## The CLI exits with code 8, or a tool returns `subscription_required`
 
-The workspace has no active plan. An owner or admin can start one from the `billingUrl` in the error or in **Settings → Plan**. Do not retry until then.
+The workspace has no active plan. An owner or admin can start one with `dun subscribe --yearly` (or `--monthly`), from the `billingUrl` in the error or in **Settings → Plan**. Do not retry until then.
 
 ## Media upload fails
 

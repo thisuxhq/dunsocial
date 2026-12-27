@@ -11,7 +11,7 @@ The DunSocial CLI is a command-line client for managing the same workspaces, acc
 | npm package | [`dunsocial`](https://www.npmjs.com/package/dunsocial) |
 | Commands | `dun`, `dunsocial` |
 | Node.js | 20 or newer |
-| Verified version | `0.18.0` on 2026-12-27; check npm for the latest release |
+| Verified version | `0.19.0` on 2026-12-27; check npm for the latest release |
 | API | `https://api.dunsocial.com` |
 | Primary audience | Terminal users, local coding agents, scripts, CI |
 
