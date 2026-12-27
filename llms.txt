@@ -13,7 +13,7 @@ Support: support@dunsocial.com
 ## Core facts
 
 - Category: AI social media management and scheduling software.
-- Price: $24 per month or $230 per year per workspace, with unlimited team members and a 14-day free trial.
+- Price: $24 per month or $230 per year per workspace, with unlimited team members and a 7-day free trial.
 - Networks: X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, Slack.
 - LinkedIn includes personal profiles; Company Pages are beta. Both take images or one video.
 - Instagram and Threads are beta-gated.

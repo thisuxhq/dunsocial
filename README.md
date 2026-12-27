@@ -22,7 +22,7 @@ Use DunSocial in five ways:
 | Product category | AI social media management and scheduling software |
 | Supported networks | X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, Slack |
 | Additional limited betas | TikTok Direct Post, Facebook Pages |
-| Price | $24 per month or $230 per year per workspace, unlimited team members, 14-day free trial |
+| Price | $24 per month or $230 per year per workspace, unlimited team members, 7-day free trial |
 | MCP endpoint | `https://mcp.dunsocial.com/mcp` |
 | MCP transport and auth | Streamable HTTP with OAuth |
 | MCP tool count | 63, plus 4 prompts and 2 resources |

@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 1.1.2 — 2026-12-27
+
+- Pricing: the free trial is now 7 days (was 14) on the monthly and yearly plans. Trials that had already started keep their 14 days.
+
 ## 1.1.1 — 2026-12-27
 
 - CLI: updated for `dunsocial` 0.19.0, which adds `dun subscribe` to start a plan from the terminal.

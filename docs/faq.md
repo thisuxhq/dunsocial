@@ -12,7 +12,7 @@ X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Dis
 
 ## How much does DunSocial cost?
 
-$24 per month or $230 per year for each workspace, with every feature and unlimited team members. There is a 14-day free trial. See [pricing](pricing.md).
+$24 per month or $230 per year for each workspace, with every feature and unlimited team members. There is a 7-day free trial. See [pricing](pricing.md).
 
 ## Is DunSocial an AI social media scheduler?
 
