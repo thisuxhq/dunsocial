@@ -16,12 +16,10 @@
     "Reddit",
     "Pinterest",
     "YouTube Shorts",
+    "TikTok",
+    "Facebook Pages",
     "Discord",
     "Slack"
-  ],
-  "additional_beta_networks": [
-    "TikTok",
-    "Facebook Pages"
   ],
   "pricing": {
     "currency": "USD",

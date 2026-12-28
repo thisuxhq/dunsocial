@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 1.1.3 — 2026-12-28
+
+- Networks: all twelve supported networks are now listed together.
+
 ## 1.1.2 — 2026-12-27
 
 - Pricing: the free trial is now 7 days (was 14) on the monthly and yearly plans. Trials that had already started keep their 14 days.
@@ -10,7 +14,7 @@
 
 ## 1.1.0 — 2026-12-27
 
-- Networks: added Discord and Slack (ten supported networks) and Facebook Pages (limited beta).
+- Networks: added Discord and Slack and Facebook Pages.
 - LinkedIn Company Pages now take one video as well as images.
 - MCP: new address `https://mcp.dunsocial.com/mcp`, 63 tools (was 43), 4 prompts, 2 resources, and one connection for several workspaces.
 - CLI: updated for `dunsocial` 0.18.0, including Instagram, TikTok, Discord, Slack, Pinterest, and analytics commands and exit code 8.

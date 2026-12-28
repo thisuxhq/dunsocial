@@ -13,7 +13,7 @@ DunSocial has one plan. It is billed per workspace.
 
 ## What is included
 
-Every feature is in the one plan: all supported networks, unlimited scheduled posts, AI writing, the media library, analytics, the MCP server, the CLI, the REST API, the SDK, and webhooks. Beta networks still need access approval.
+Every feature is in the one plan: all supported networks, unlimited scheduled posts, AI writing, the media library, analytics, the MCP server, the CLI, the REST API, the SDK, and webhooks.
 
 Network limits still apply, such as X's monthly posting cap.
 

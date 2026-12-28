@@ -22,9 +22,9 @@ If two sources differ, the public claim is narrowed until it is true in both, or
 | --- | --- | --- |
 | DunSocial is AI social media management and scheduling software | [Homepage](https://www.dunsocial.com) | Shared SEO/product constants and public docs overview |
 | Price and trial | [Pricing page](https://www.dunsocial.com/pricing) | Public product facts and billing docs |
-| Ten supported networks | [Homepage platform matrix](https://www.dunsocial.com/#platform-support) | Composer account mapping and platform docs |
-| TikTok and Facebook Pages are limited beta | [TikTok page](https://www.dunsocial.com/platforms/tiktok), [Facebook docs](https://www.dunsocial.com/docs/platforms/post-to-facebook) | Connect and publish flows |
-| Platform formats and beta states | [Platform docs](https://www.dunsocial.com/docs/platforms/post-to-x-twitter) | Composer validation, platform services, shared limits |
+| Supported networks | [Homepage platform matrix](https://www.dunsocial.com/#platform-support) | Composer account mapping and platform docs |
+| TikTok and Facebook Pages | [TikTok page](https://www.dunsocial.com/platforms/tiktok), [Facebook docs](https://www.dunsocial.com/docs/platforms/post-to-facebook) | Connect and publish flows |
+| Platform formats | [Platform docs](https://www.dunsocial.com/docs/platforms/post-to-x-twitter) | Composer validation, platform services, shared limits |
 | 63 MCP tools | [MCP documentation](https://www.dunsocial.com/docs/mcp) and [live MCP health metadata](https://mcp.dunsocial.com/mcp/health) | MCP server registration contains the same 63 names as [the tool reference](mcp/tools.md) |
 | MCP endpoint | [MCP setup docs](https://www.dunsocial.com/docs/mcp/connect/connect-your-assistant) | API MCP route and configuration |
 | MCP uses OAuth and Streamable HTTP | [MCP setup docs](https://www.dunsocial.com/docs/mcp/getting-started/authentication) | MCP HTTP route and authorization middleware |
@@ -67,7 +67,6 @@ The audit deliberately did not publish:
 
 - Each factual document includes a verification date.
 - Version claims include a date and point readers to the live registry.
-- Beta status is always preserved.
 - Exact network limits should be rechecked when a platform changes its API.
 - Client-specific MCP setup should be treated as UI-sensitive; the endpoint and OAuth flow are more stable than menu names.
 - Corrections should include a public source whenever one exists.

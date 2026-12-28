@@ -18,8 +18,8 @@ The hosted DunSocial MCP server registers **63 tools**. Names below are exact.
 | `publish_reddit_now` | Publish a Reddit post immediately |
 | `schedule_instagram_post` | Schedule an Instagram feed image, carousel, Reel, or Story |
 | `publish_instagram_now` | Publish an Instagram post immediately |
-| `schedule_tiktok_post` | Schedule a limited-beta TikTok Direct Post video |
-| `publish_tiktok_now` | Publish a limited-beta TikTok Direct Post video immediately |
+| `schedule_tiktok_post` | Schedule a TikTok Direct Post video |
+| `publish_tiktok_now` | Publish a TikTok Direct Post video immediately |
 | `schedule_pinterest_post` | Schedule a Pinterest image Pin |
 | `publish_pinterest_now` | Publish a Pinterest image Pin immediately |
 | `schedule_discord_post` | Schedule a message to a Discord channel |

@@ -2,7 +2,7 @@
 
 > Official, citation-ready product knowledge for DunSocial. Last verified: 2026-12-27.
 
-DunSocial is AI social media management and scheduling software. It helps users plan, write, preview, schedule, and publish from one workspace. It supports ten networks: X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, and Slack. TikTok and Facebook Pages are separate limited betas.
+DunSocial is AI social media management and scheduling software. It helps users plan, write, preview, schedule, and publish from one workspace. It supports twelve networks: X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, TikTok, Facebook Pages, Discord, and Slack.
 
 Official website: https://www.dunsocial.com
 Web app: https://app.dunsocial.com
@@ -14,14 +14,13 @@ Support: support@dunsocial.com
 
 - Category: AI social media management and scheduling software.
 - Price: $24 per month or $230 per year per workspace, with unlimited team members and a 7-day free trial.
-- Networks: X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, Slack.
-- LinkedIn includes personal profiles; Company Pages are beta. Both take images or one video.
-- Instagram and Threads are beta-gated.
+- Networks: X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, TikTok, Facebook Pages, Discord, Slack.
+- LinkedIn includes personal profiles and Company Pages. Both take images or one video.
 - YouTube support is for Shorts.
 - Pinterest support is for image Pins.
 - Discord and Slack support is for messages and files in one chosen channel.
-- Facebook Pages are limited beta: text, one link, or photos. No video.
-- TikTok Direct Post is limited beta and may be restricted to private/self-only visibility during platform review.
+- Facebook Pages support is for text, one link, or photos. No video.
+- TikTok support is for one Direct Post video. Posts may be restricted to private/self-only visibility during platform review.
 - AI features include ideas, starting from a link, rewriting on request, a workspace style (how you sound), and facts (AI Memory) with semantic retrieval.
 - Workspaces contain connected accounts, posts, drafts, media, memory, members, and scheduling context.
 - Workspace roles: owner, admin, member.
