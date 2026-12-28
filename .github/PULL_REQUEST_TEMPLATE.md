@@ -11,7 +11,7 @@
 
 ## Checklist
 
-- [ ] Claims stay qualified (beta, account type, media format)
+- [ ] Claims stay qualified (account type, media format)
 - [ ] No secrets, customer data, internal links, roadmaps, or private metrics
 - [ ] “Last verified” date updated only after rechecking the source
 - [ ] `docs/sources.md` updated if a verified claim changed

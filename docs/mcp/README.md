@@ -91,7 +91,7 @@ Use the dedicated Instagram tools for feed images, carousels, Reels, or Stories 
 
 ### TikTok
 
-Use the dedicated TikTok tools for the limited-beta Direct Post video flow and privacy controls.
+Use the dedicated TikTok tools for the Direct Post video flow and privacy controls.
 
 ### Pinterest
 
@@ -103,7 +103,7 @@ List channels first, then use the dedicated schedule or publish tool with a real
 
 ### Facebook Pages
 
-Use the generic tools with the Page account ID. Pages take text, one link, or photos, in limited beta.
+Use the generic tools with the Page account ID. Pages take text, one link, or photos.
 
 ### X threads
 

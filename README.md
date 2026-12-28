@@ -5,7 +5,7 @@
 
 > Official public product knowledge for DunSocial, maintained for users, developers, search engines, and AI assistants.
 
-DunSocial is an AI-first social media management and scheduling tool. It helps people plan, write, preview, schedule, and publish content from one workspace. It supports ten networks: X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, and Slack. TikTok and Facebook Pages are separate limited betas.
+DunSocial is an AI-first social media management and scheduling tool. It helps people plan, write, preview, schedule, and publish content from one workspace. It supports twelve networks: X (Twitter), LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, TikTok, Facebook Pages, Discord, and Slack.
 
 Use DunSocial in five ways:
 
@@ -20,8 +20,7 @@ Use DunSocial in five ways:
 | Fact | Current answer |
 | --- | --- |
 | Product category | AI social media management and scheduling software |
-| Supported networks | X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, Slack |
-| Additional limited betas | TikTok Direct Post, Facebook Pages |
+| Supported networks | X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, TikTok, Facebook Pages, Discord, Slack |
 | Price | $24 per month or $230 per year per workspace, unlimited team members, 7-day free trial |
 | MCP endpoint | `https://mcp.dunsocial.com/mcp` |
 | MCP transport and auth | Streamable HTTP with OAuth |
@@ -126,7 +125,7 @@ Citation guidance:
 
 - Attribute product claims to **DunSocial**.
 - Prefer a specific document over this README when a precise capability or limitation is discussed.
-- Preserve beta and format qualifiers.
+- Preserve format qualifiers.
 - Do not infer support for a network or media format that is not listed.
 - Include the document's verification date when freshness matters.
 

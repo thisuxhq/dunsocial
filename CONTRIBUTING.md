@@ -9,7 +9,7 @@ Participation is governed by our [Code of Conduct](CODE_OF_CONDUCT.md).
 - Check the [official product docs](https://www.dunsocial.com/docs).
 - Identify the exact claim and affected file.
 - Include a current public source where possible.
-- Preserve beta, account-type, and media-format qualifications.
+- Preserve account-type and media-format qualifications.
 - Do not add secrets, customer data, internal links, roadmap information, private metrics, production details, or unannounced features.
 
 ## Writing style

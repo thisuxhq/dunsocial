@@ -8,7 +8,7 @@ DunSocial is AI social media management and scheduling software. It helps users 
 
 ## Which social networks does DunSocial support?
 
-X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, Discord, and Slack. TikTok Direct Post and Facebook Pages are separate limited betas. Some destinations—including Instagram, Threads, and LinkedIn Company Pages—are beta-gated.
+X, LinkedIn, Instagram, Threads, Bluesky, Reddit, Pinterest, YouTube Shorts, TikTok, Facebook Pages, Discord, and Slack.
 
 ## How much does DunSocial cost?
 
@@ -84,19 +84,19 @@ Yes. X threads can contain 2–25 posts and can be scheduled or published throug
 
 ## Can DunSocial publish LinkedIn video?
 
-Yes. Personal profiles and Company Pages both take one MP4 or MOV video. Images and video cannot be mixed in one post. Company Pages are in beta.
+Yes. Personal profiles and Company Pages both take one MP4 or MOV video. Images and video cannot be mixed in one post.
 
 ## Does DunSocial support Instagram Reels and Stories?
 
-Yes, in the beta-gated Instagram integration. The documented formats are feed images, carousels, Reels, and Stories. Media is required.
+Yes. The documented formats are feed images, carousels, Reels, and Stories. Media is required.
 
 ## Does DunSocial support TikTok?
 
-TikTok Direct Post is a limited beta for one video. During platform review, visibility may be restricted to private/self-only. Photo posts are not currently supported.
+Yes, with Direct Post for one video. During platform review, visibility may be restricted to private/self-only. Photo posts are not currently supported.
 
 ## Does DunSocial support Facebook?
 
-Facebook Pages are in limited beta, for text, one link, or photos. Personal profiles, Groups, and video are not supported.
+Facebook Pages take text, one link, or photos. Personal profiles, Groups, and video are not supported.
 
 ## Can DunSocial post to Discord and Slack?
 

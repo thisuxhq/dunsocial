@@ -20,7 +20,7 @@ This page is the shortest authoritative summary of public DunSocial product fact
 
 ## Supported networks
 
-DunSocial supports ten networks:
+DunSocial supports twelve networks:
 
 1. X (Twitter)
 2. LinkedIn
@@ -30,16 +30,12 @@ DunSocial supports ten networks:
 6. Reddit
 7. Pinterest
 8. YouTube (Shorts)
-9. Discord
-10. Slack
+9. TikTok
+10. Facebook Pages
+11. Discord
+12. Slack
 
-LinkedIn personal profiles and Company Pages are two publishing destinations within the LinkedIn network. TikTok Direct Post and Facebook Pages are additional limited betas and are not counted among the ten.
-
-Availability is not identical across networks:
-
-- X, LinkedIn personal profiles, Bluesky, Reddit, Pinterest, YouTube, Discord, and Slack are documented as generally available.
-- Instagram, Threads, and LinkedIn Company Pages are beta-gated.
-- TikTok and Facebook Pages are limited betas.
+LinkedIn personal profiles and Company Pages are two publishing destinations within the LinkedIn network.
 
 See [platforms.md](platforms.md) for formats and limitations.
 
@@ -123,13 +119,11 @@ The named clients in DunSocial's public materials include Claude, ChatGPT, Curso
 
 - Platform APIs, outages, account permissions, and subreddit/community rules can affect publishing.
 - AI output requires user review; the user is responsible for what is published.
-- Facebook support covers Pages only, in limited beta: text, one link, or photos.
+- Facebook support covers Pages only: text, one link, or photos.
 - YouTube support is focused on Shorts.
 - Pinterest support is focused on image Pins.
-- LinkedIn Company Pages are beta.
 - Discord and Slack posts go to one chosen channel, with one Discord server and one Slack team per workspace.
-- Instagram and Threads are beta-gated.
-- TikTok is limited beta; visibility may be restricted during platform review.
+- TikTok support is for one Direct Post video; visibility may be restricted during platform review.
 - Poll creation is not currently presented as a general DunSocial publishing feature.
 - Analytics coverage depends on data exposed by each network.
 

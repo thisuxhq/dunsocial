@@ -26,7 +26,7 @@ body:
     id: proposal
     attributes:
       label: Proposal
-      description: Page, heading, or fact you would add. Preserve beta and format qualifiers.
+      description: Page, heading, or fact you would add. Preserve format qualifiers.
     validations:
       required: true
   - type: textarea

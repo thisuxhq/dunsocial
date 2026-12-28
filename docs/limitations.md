@@ -6,14 +6,8 @@ Reliable product documentation should say what is not supported as clearly as wh
 
 ## Network availability
 
-- Instagram is beta-gated.
-- Threads is beta-gated.
-- LinkedIn Company Pages are beta-gated.
-- TikTok Direct Post is a limited beta.
-- Facebook Pages are a limited beta. Personal profiles and Groups are not supported.
+- Facebook support covers Pages. Personal profiles and Groups are not supported.
 - Mastodon is not supported.
-
-Beta access can require approval before an account can connect.
 
 ## Format limits
 
@@ -24,7 +18,7 @@ Beta access can require approval before an account can connect.
 - Facebook Pages do not take video.
 - Discord and Slack posts go to one channel, with one server or team per workspace.
 - Instagram requires media; it is not a text-only destination.
-- TikTok supports Direct Post video, not photo posts, in the current beta.
+- TikTok supports Direct Post video, not photo posts.
 - Poll creation is not currently presented as a general publishing capability.
 - Exact character, media-size, duration, aspect-ratio, and carousel limits differ by network and can change.
 
