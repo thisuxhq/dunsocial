@@ -20,7 +20,7 @@ Support: support@dunsocial.com
 - Pinterest support is for image Pins.
 - Discord and Slack support is for messages and files in one chosen channel.
 - Facebook Pages support is for text, one link, or photos. No video.
-- TikTok support is for one Direct Post video. Posts may be restricted to private/self-only visibility during platform review.
+- TikTok support is for one Direct Post video. The person chooses who can watch it: everyone, friends, followers, or only them.
 - AI features include ideas, starting from a link, rewriting on request, a workspace style (how you sound), and facts (AI Memory) with semantic retrieval.
 - Workspaces contain connected accounts, posts, drafts, media, memory, members, and scheduling context.
 - Workspace roles: owner, admin, member.

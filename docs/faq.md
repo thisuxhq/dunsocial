@@ -92,7 +92,7 @@ Yes. The documented formats are feed images, carousels, Reels, and Stories. Medi
 
 ## Does DunSocial support TikTok?
 
-Yes, with Direct Post for one video. During platform review, visibility may be restricted to private/self-only. Photo posts are not currently supported.
+Yes, with Direct Post for one video. You choose who can watch it: everyone, friends, followers, or only you. Photo posts are not currently supported.
 
 ## Does DunSocial support Facebook?
 

@@ -123,7 +123,7 @@ The named clients in DunSocial's public materials include Claude, ChatGPT, Curso
 - YouTube support is focused on Shorts.
 - Pinterest support is focused on image Pins.
 - Discord and Slack posts go to one chosen channel, with one Discord server and one Slack team per workspace.
-- TikTok support is for one Direct Post video; visibility may be restricted during platform review.
+- TikTok support is for one Direct Post video with a choice of who can watch it: everyone, friends, followers, or only the account owner.
 - Poll creation is not currently presented as a general DunSocial publishing feature.
 - Analytics coverage depends on data exposed by each network.
 
