@@ -22,7 +22,7 @@ DunSocial supports twelve networks: X, LinkedIn, Instagram, Threads, Bluesky, Re
 | Discord | Yes | Yes | Yes | 2,000 characters; up to 10 attachments, 25 MB in total; one text or announcement channel per post |
 | Slack | Yes | Yes | Yes | 4,000 characters; up to 10 files, 50 MB each; one public or private channel per post |
 | Facebook Page | Yes | Yes | No | Text, one link, or up to 10 photos; Pages only, not personal profiles |
-| TikTok | Caption | No | Yes | One Direct Post video; privacy options depend on the connected account and platform review state |
+| TikTok | Caption | No | Yes | One Direct Post video; privacy options depend on the connected account |
 
 The table is intentionally conservative. Network APIs change, and the current DunSocial composer and public documentation take precedence over generic limits published by a network.
 
@@ -106,7 +106,7 @@ Relevant search terms: YouTube Shorts scheduler, social media scheduler with You
 
 DunSocial supports one video, a caption, a privacy level, comment/duet/stitch controls, and disclosure of promotional content.
 
-Until platform review requirements are satisfied for a connected environment, a post may be restricted to private or self-only visibility. Photo posts are not currently supported.
+A video can go to everyone, friends, followers, or only the account owner. TikTok offers only what the connected account allows. Photo posts are not currently supported.
 
 Relevant search terms: TikTok Direct Post scheduler, TikTok MCP, TikTok video scheduling.
 
