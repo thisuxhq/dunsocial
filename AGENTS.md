@@ -31,7 +31,6 @@ Find every copy with `grep -rn "<old value>" .` before you edit.
 ## Check your change
 
 ```bash
-bunx markdownlint-cli2 "**/*.md" "#node_modules"
 bun -e 'await Bun.file("dunsocial.json").json()'
 ```
 
